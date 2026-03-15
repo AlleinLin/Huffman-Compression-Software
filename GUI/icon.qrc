@@ -1,0 +1,8 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>img/3ds-blend-files-svgrepo-com.png</file>
+        <file>img/compress-files-rar-svgrepo-com.png</file>
+        <file>img/logo.png</file>
+        <file>img/Start_1.png</file>
+    </qresource>
+</RCC>
